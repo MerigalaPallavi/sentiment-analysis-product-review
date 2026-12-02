@@ -1,0 +1,295 @@
+Product_ID,Product_Name,Customer_ID,Review_Text,Rating,Review_Date,Clean_Text,Score,Sentiment
+P1,Wireless Earbuds,C134,"Terrible, broke after a week",1,2024-08-19,terrible broke week,-2,Negative
+P3,Yoga Mat,C86,"Very happy, fantastic and durable",4,2024-09-26,happy fantastic durable,3,Positive
+P5,Water Bottle,C22,"Amazing product, highly recommended",5,2024-08-07,amazing product highly recommended,2,Positive
+P4,Laptop Stand,C69,"Very happy, fantastic and durable",4,2024-05-16,happy fantastic durable,3,Positive
+P5,Water Bottle,C4,"Bad design, cheap and useless",2,2024-01-23,bad design cheap useless,-3,Negative
+P6,Desk Lamp,C199,"Terrible, broke after a week",1,2024-07-26,terrible broke week,-2,Negative
+P2,Coffee Maker,C155,"Terrible, broke after a week",2,2024-01-20,terrible broke week,-2,Negative
+P3,Yoga Mat,C135,"Amazing product, highly recommended",5,2024-01-12,amazing product highly recommended,2,Positive
+P6,Desk Lamp,C30,Standard size as listed,3,2024-04-25,standard size listed,0,Neutral
+P3,Yoga Mat,C33,Standard size as listed,3,2024-09-15,standard size listed,0,Neutral
+P2,Coffee Maker,C83,Package contains the item and a manual,3,2024-06-07,package contains item manual,0,Neutral
+P1,Wireless Earbuds,C59,Package contains the item and a manual,3,2024-05-23,package contains item manual,0,Neutral
+P1,Wireless Earbuds,C162,"Amazing product, highly recommended",4,2024-01-10,amazing product highly recommended,2,Positive
+P4,Laptop Stand,C59,It arrived on Tuesday,3,2024-08-15,arrived tuesday,0,Neutral
+P2,Coffee Maker,C127,Package contains the item and a manual,3,2024-06-20,package contains item manual,0,Neutral
+P2,Coffee Maker,C22,Great value and works perfectly,4,2024-11-18,great value works perfectly,3,Positive
+P3,Yoga Mat,C46,Standard size as listed,3,2024-09-07,standard size listed,0,Neutral
+P1,Wireless Earbuds,C61,Great value and works perfectly,4,2024-09-23,great value works perfectly,3,Positive
+P4,Laptop Stand,C51,"Very happy, fantastic and durable",4,2024-01-24,happy fantastic durable,3,Positive
+P6,Desk Lamp,C33,Great value and works perfectly,4,2024-12-09,great value works perfectly,3,Positive
+P4,Laptop Stand,C116,Package contains the item and a manual,3,2024-06-12,package contains item manual,0,Neutral
+P6,Desk Lamp,C180,Package contains the item and a manual,3,2024-11-10,package contains item manual,0,Neutral
+P6,Desk Lamp,C138,"Excellent quality, I love it",5,2024-01-19,excellent quality love,2,Positive
+P6,Desk Lamp,C63,Standard size as listed,3,2024-11-21,standard size listed,0,Neutral
+P1,Wireless Earbuds,C64,"Excellent quality, I love it",5,2024-04-26,excellent quality love,2,Positive
+P3,Yoga Mat,C79,Package contains the item and a manual,3,2024-01-20,package contains item manual,0,Neutral
+P3,Yoga Mat,C93,Standard size as listed,3,2024-05-19,standard size listed,0,Neutral
+P5,Water Bottle,C80,"Amazing product, highly recommended",4,2024-06-10,amazing product highly recommended,2,Positive
+P2,Coffee Maker,C129,"Terrible, broke after a week",1,2024-12-06,terrible broke week,-2,Negative
+P3,Yoga Mat,C160,It arrived on Tuesday,3,2024-02-09,arrived tuesday,0,Neutral
+P3,Yoga Mat,C126,"Bad design, cheap and useless",1,2024-11-16,bad design cheap useless,-3,Negative
+P6,Desk Lamp,C114,"Amazing product, highly recommended",5,2024-03-18,amazing product highly recommended,2,Positive
+P6,Desk Lamp,C163,"Excellent quality, I love it",5,2024-06-13,excellent quality love,2,Positive
+P4,Laptop Stand,C144,"Amazing product, highly recommended",5,2024-05-05,amazing product highly recommended,2,Positive
+P4,Laptop Stand,C86,"Terrible, broke after a week",2,2024-10-19,terrible broke week,-2,Negative
+P6,Desk Lamp,C64,"Excellent quality, I love it",4,2024-09-14,excellent quality love,2,Positive
+P5,Water Bottle,C150,Great value and works perfectly,5,2024-07-03,great value works perfectly,3,Positive
+P6,Desk Lamp,C2,It arrived on Tuesday,3,2024-07-24,arrived tuesday,0,Neutral
+P4,Laptop Stand,C196,"Excellent quality, I love it",4,2024-07-22,excellent quality love,2,Positive
+P4,Laptop Stand,C55,Package contains the item and a manual,3,2024-12-27,package contains item manual,0,Neutral
+P1,Wireless Earbuds,C101,"Awful experience, very disappointed",2,2024-06-06,awful experience disappointed,-2,Negative
+P6,Desk Lamp,C185,"Very happy, fantastic and durable",4,2024-05-04,happy fantastic durable,3,Positive
+P4,Laptop Stand,C1,Poor quality and a waste of money,1,2024-03-17,poor quality waste money,-2,Negative
+P5,Water Bottle,C140,Poor quality and a waste of money,2,2024-09-09,poor quality waste money,-2,Negative
+P4,Laptop Stand,C116,"Terrible, broke after a week",2,2024-06-24,terrible broke week,-2,Negative
+P4,Laptop Stand,C96,"Awful experience, very disappointed",2,2024-06-10,awful experience disappointed,-2,Negative
+P3,Yoga Mat,C9,Package contains the item and a manual,3,2024-11-06,package contains item manual,0,Neutral
+P4,Laptop Stand,C102,Standard size as listed,3,2024-05-22,standard size listed,0,Neutral
+P4,Laptop Stand,C30,"Terrible, broke after a week",2,2024-01-19,terrible broke week,-2,Negative
+P1,Wireless Earbuds,C131,"Excellent quality, I love it",5,2024-06-04,excellent quality love,2,Positive
+P3,Yoga Mat,C150,Package contains the item and a manual,3,2024-12-11,package contains item manual,0,Neutral
+P3,Yoga Mat,C196,Standard size as listed,3,2024-11-14,standard size listed,0,Neutral
+P6,Desk Lamp,C94,Poor quality and a waste of money,2,2024-07-10,poor quality waste money,-2,Negative
+P3,Yoga Mat,C127,Poor quality and a waste of money,2,2024-10-04,poor quality waste money,-2,Negative
+P3,Yoga Mat,C199,"Excellent quality, I love it",4,2024-02-14,excellent quality love,2,Positive
+P5,Water Bottle,C2,Package contains the item and a manual,3,2024-09-07,package contains item manual,0,Neutral
+P5,Water Bottle,C7,Standard size as listed,3,2024-04-21,standard size listed,0,Neutral
+P2,Coffee Maker,C33,It arrived on Tuesday,3,2024-11-27,arrived tuesday,0,Neutral
+P6,Desk Lamp,C55,Great value and works perfectly,4,2024-08-27,great value works perfectly,3,Positive
+P1,Wireless Earbuds,C11,It arrived on Tuesday,3,2024-05-01,arrived tuesday,0,Neutral
+P3,Yoga Mat,C161,It arrived on Tuesday,3,2024-05-09,arrived tuesday,0,Neutral
+P1,Wireless Earbuds,C85,"Excellent quality, I love it",4,2024-06-12,excellent quality love,2,Positive
+P5,Water Bottle,C120,"Terrible, broke after a week",1,2024-09-12,terrible broke week,-2,Negative
+P3,Yoga Mat,C81,"Amazing product, highly recommended",5,2024-06-09,amazing product highly recommended,2,Positive
+P2,Coffee Maker,C68,"Very happy, fantastic and durable",4,2024-02-26,happy fantastic durable,3,Positive
+P2,Coffee Maker,C6,Package contains the item and a manual,3,2024-11-23,package contains item manual,0,Neutral
+P5,Water Bottle,C61,"Awful experience, very disappointed",1,2024-02-18,awful experience disappointed,-2,Negative
+P2,Coffee Maker,C190,Package contains the item and a manual,3,2024-07-14,package contains item manual,0,Neutral
+P5,Water Bottle,C102,Package contains the item and a manual,3,2024-05-01,package contains item manual,0,Neutral
+P1,Wireless Earbuds,C14,It arrived on Tuesday,3,2024-01-02,arrived tuesday,0,Neutral
+P5,Water Bottle,C72,It arrived on Tuesday,3,2024-10-26,arrived tuesday,0,Neutral
+P5,Water Bottle,C130,Package contains the item and a manual,3,2024-02-06,package contains item manual,0,Neutral
+P1,Wireless Earbuds,C70,"Awful experience, very disappointed",1,2024-12-16,awful experience disappointed,-2,Negative
+P1,Wireless Earbuds,C173,Poor quality and a waste of money,2,2024-10-20,poor quality waste money,-2,Negative
+P4,Laptop Stand,C93,It arrived on Tuesday,3,2024-10-18,arrived tuesday,0,Neutral
+P1,Wireless Earbuds,C109,"Amazing product, highly recommended",5,2024-03-18,amazing product highly recommended,2,Positive
+P1,Wireless Earbuds,C150,Standard size as listed,3,2024-10-06,standard size listed,0,Neutral
+P6,Desk Lamp,C92,Package contains the item and a manual,3,2024-06-05,package contains item manual,0,Neutral
+P5,Water Bottle,C196,Standard size as listed,3,2024-04-10,standard size listed,0,Neutral
+P4,Laptop Stand,C53,Great value and works perfectly,4,2024-10-05,great value works perfectly,3,Positive
+P1,Wireless Earbuds,C34,It arrived on Tuesday,3,2024-03-06,arrived tuesday,0,Neutral
+P2,Coffee Maker,C68,Package contains the item and a manual,3,2024-11-27,package contains item manual,0,Neutral
+P2,Coffee Maker,C91,Great value and works perfectly,4,2024-11-11,great value works perfectly,3,Positive
+P6,Desk Lamp,C33,"Awful experience, very disappointed",1,2024-03-18,awful experience disappointed,-2,Negative
+P1,Wireless Earbuds,C33,"Bad design, cheap and useless",1,2024-04-05,bad design cheap useless,-3,Negative
+P5,Water Bottle,C131,Standard size as listed,3,2024-08-06,standard size listed,0,Neutral
+P3,Yoga Mat,C92,Package contains the item and a manual,3,2024-03-09,package contains item manual,0,Neutral
+P4,Laptop Stand,C32,"Bad design, cheap and useless",2,2024-10-16,bad design cheap useless,-3,Negative
+P3,Yoga Mat,C174,Poor quality and a waste of money,1,2024-11-28,poor quality waste money,-2,Negative
+P5,Water Bottle,C176,Poor quality and a waste of money,1,2024-11-23,poor quality waste money,-2,Negative
+P2,Coffee Maker,C139,"Amazing product, highly recommended",4,2024-12-02,amazing product highly recommended,2,Positive
+P3,Yoga Mat,C194,"Awful experience, very disappointed",2,2024-02-08,awful experience disappointed,-2,Negative
+P1,Wireless Earbuds,C113,"Excellent quality, I love it",5,2024-03-08,excellent quality love,2,Positive
+P2,Coffee Maker,C144,It arrived on Tuesday,3,2024-04-17,arrived tuesday,0,Neutral
+P4,Laptop Stand,C29,"Awful experience, very disappointed",2,2024-11-10,awful experience disappointed,-2,Negative
+P2,Coffee Maker,C13,Great value and works perfectly,4,2024-12-24,great value works perfectly,3,Positive
+P4,Laptop Stand,C181,"Awful experience, very disappointed",1,2024-02-24,awful experience disappointed,-2,Negative
+P5,Water Bottle,C189,"Amazing product, highly recommended",5,2024-04-13,amazing product highly recommended,2,Positive
+P6,Desk Lamp,C130,"Amazing product, highly recommended",4,2024-04-20,amazing product highly recommended,2,Positive
+P1,Wireless Earbuds,C170,Package contains the item and a manual,3,2024-07-10,package contains item manual,0,Neutral
+P5,Water Bottle,C8,"Amazing product, highly recommended",4,2024-08-22,amazing product highly recommended,2,Positive
+P2,Coffee Maker,C152,"Awful experience, very disappointed",1,2024-03-07,awful experience disappointed,-2,Negative
+P2,Coffee Maker,C194,Package contains the item and a manual,3,2024-11-05,package contains item manual,0,Neutral
+P6,Desk Lamp,C31,It arrived on Tuesday,3,2024-10-01,arrived tuesday,0,Neutral
+P2,Coffee Maker,C128,"Amazing product, highly recommended",5,2024-04-01,amazing product highly recommended,2,Positive
+P1,Wireless Earbuds,C84,"Awful experience, very disappointed",1,2024-06-05,awful experience disappointed,-2,Negative
+P5,Water Bottle,C5,Great value and works perfectly,4,2024-04-22,great value works perfectly,3,Positive
+P5,Water Bottle,C112,"Very happy, fantastic and durable",4,2024-10-01,happy fantastic durable,3,Positive
+P1,Wireless Earbuds,C63,"Terrible, broke after a week",1,2024-05-11,terrible broke week,-2,Negative
+P4,Laptop Stand,C87,"Terrible, broke after a week",2,2024-07-26,terrible broke week,-2,Negative
+P2,Coffee Maker,C45,"Excellent quality, I love it",4,2024-05-26,excellent quality love,2,Positive
+P4,Laptop Stand,C100,"Excellent quality, I love it",5,2024-06-13,excellent quality love,2,Positive
+P5,Water Bottle,C90,Great value and works perfectly,5,2024-08-09,great value works perfectly,3,Positive
+P1,Wireless Earbuds,C79,"Terrible, broke after a week",1,2024-08-09,terrible broke week,-2,Negative
+P3,Yoga Mat,C89,"Excellent quality, I love it",5,2024-06-15,excellent quality love,2,Positive
+P3,Yoga Mat,C32,"Bad design, cheap and useless",1,2024-05-06,bad design cheap useless,-3,Negative
+P4,Laptop Stand,C42,"Very happy, fantastic and durable",4,2024-11-08,happy fantastic durable,3,Positive
+P3,Yoga Mat,C150,"Terrible, broke after a week",2,2024-01-07,terrible broke week,-2,Negative
+P1,Wireless Earbuds,C166,It arrived on Tuesday,3,2024-02-24,arrived tuesday,0,Neutral
+P4,Laptop Stand,C137,Poor quality and a waste of money,2,2024-03-02,poor quality waste money,-2,Negative
+P1,Wireless Earbuds,C165,"Terrible, broke after a week",2,2024-12-23,terrible broke week,-2,Negative
+P2,Coffee Maker,C122,"Excellent quality, I love it",4,2024-02-13,excellent quality love,2,Positive
+P3,Yoga Mat,C109,Great value and works perfectly,5,2024-04-09,great value works perfectly,3,Positive
+P5,Water Bottle,C27,Package contains the item and a manual,3,2024-05-01,package contains item manual,0,Neutral
+P1,Wireless Earbuds,C198,Great value and works perfectly,5,2024-09-18,great value works perfectly,3,Positive
+P6,Desk Lamp,C61,Standard size as listed,3,2024-10-05,standard size listed,0,Neutral
+P3,Yoga Mat,C130,Great value and works perfectly,4,2024-07-27,great value works perfectly,3,Positive
+P4,Laptop Stand,C31,"Terrible, broke after a week",1,2024-11-15,terrible broke week,-2,Negative
+P1,Wireless Earbuds,C169,"Excellent quality, I love it",5,2024-05-09,excellent quality love,2,Positive
+P6,Desk Lamp,C80,"Bad design, cheap and useless",1,2024-02-22,bad design cheap useless,-3,Negative
+P2,Coffee Maker,C36,Standard size as listed,3,2024-06-10,standard size listed,0,Neutral
+P4,Laptop Stand,C134,Package contains the item and a manual,3,2024-03-05,package contains item manual,0,Neutral
+P5,Water Bottle,C95,"Terrible, broke after a week",1,2024-08-09,terrible broke week,-2,Negative
+P4,Laptop Stand,C100,"Amazing product, highly recommended",4,2024-09-26,amazing product highly recommended,2,Positive
+P1,Wireless Earbuds,C156,"Amazing product, highly recommended",4,2024-03-05,amazing product highly recommended,2,Positive
+P2,Coffee Maker,C166,Package contains the item and a manual,3,2024-06-02,package contains item manual,0,Neutral
+P4,Laptop Stand,C95,"Terrible, broke after a week",2,2024-04-02,terrible broke week,-2,Negative
+P3,Yoga Mat,C175,Standard size as listed,3,2024-05-06,standard size listed,0,Neutral
+P5,Water Bottle,C142,Standard size as listed,3,2024-12-02,standard size listed,0,Neutral
+P5,Water Bottle,C144,"Very happy, fantastic and durable",4,2024-11-18,happy fantastic durable,3,Positive
+P2,Coffee Maker,C130,"Very happy, fantastic and durable",5,2024-08-07,happy fantastic durable,3,Positive
+P6,Desk Lamp,C114,"Bad design, cheap and useless",1,2024-09-18,bad design cheap useless,-3,Negative
+P1,Wireless Earbuds,C125,"Awful experience, very disappointed",1,2024-01-06,awful experience disappointed,-2,Negative
+P5,Water Bottle,C128,"Bad design, cheap and useless",1,2024-04-28,bad design cheap useless,-3,Negative
+P5,Water Bottle,C42,Standard size as listed,3,2024-12-13,standard size listed,0,Neutral
+P6,Desk Lamp,C177,"Very happy, fantastic and durable",5,2024-09-15,happy fantastic durable,3,Positive
+P6,Desk Lamp,C150,"Bad design, cheap and useless",1,2024-12-22,bad design cheap useless,-3,Negative
+P2,Coffee Maker,C14,"Excellent quality, I love it",5,2024-06-15,excellent quality love,2,Positive
+P3,Yoga Mat,C186,"Terrible, broke after a week",1,2024-06-26,terrible broke week,-2,Negative
+P5,Water Bottle,C55,Great value and works perfectly,5,2024-07-08,great value works perfectly,3,Positive
+P2,Coffee Maker,C92,Package contains the item and a manual,3,2024-11-19,package contains item manual,0,Neutral
+P2,Coffee Maker,C97,Standard size as listed,3,2024-03-10,standard size listed,0,Neutral
+P6,Desk Lamp,C132,"Terrible, broke after a week",2,2024-03-27,terrible broke week,-2,Negative
+P4,Laptop Stand,C179,It arrived on Tuesday,3,2024-06-16,arrived tuesday,0,Neutral
+P1,Wireless Earbuds,C182,"Awful experience, very disappointed",2,2024-02-25,awful experience disappointed,-2,Negative
+P5,Water Bottle,C75,"Excellent quality, I love it",5,2024-09-09,excellent quality love,2,Positive
+P5,Water Bottle,C76,"Bad design, cheap and useless",1,2024-04-23,bad design cheap useless,-3,Negative
+P1,Wireless Earbuds,C79,Standard size as listed,3,2024-02-21,standard size listed,0,Neutral
+P1,Wireless Earbuds,C174,Standard size as listed,3,2024-08-26,standard size listed,0,Neutral
+P2,Coffee Maker,C3,Package contains the item and a manual,3,2024-07-14,package contains item manual,0,Neutral
+P4,Laptop Stand,C186,It arrived on Tuesday,3,2024-10-02,arrived tuesday,0,Neutral
+P4,Laptop Stand,C66,Standard size as listed,3,2024-08-06,standard size listed,0,Neutral
+P2,Coffee Maker,C124,Great value and works perfectly,4,2024-06-06,great value works perfectly,3,Positive
+P5,Water Bottle,C122,"Bad design, cheap and useless",1,2024-02-05,bad design cheap useless,-3,Negative
+P1,Wireless Earbuds,C139,"Bad design, cheap and useless",2,2024-04-14,bad design cheap useless,-3,Negative
+P4,Laptop Stand,C102,"Bad design, cheap and useless",2,2024-09-04,bad design cheap useless,-3,Negative
+P2,Coffee Maker,C5,Standard size as listed,3,2024-04-13,standard size listed,0,Neutral
+P6,Desk Lamp,C161,"Excellent quality, I love it",5,2024-07-02,excellent quality love,2,Positive
+P4,Laptop Stand,C29,Standard size as listed,3,2024-01-07,standard size listed,0,Neutral
+P6,Desk Lamp,C165,It arrived on Tuesday,3,2024-02-05,arrived tuesday,0,Neutral
+P5,Water Bottle,C121,Standard size as listed,3,2024-06-01,standard size listed,0,Neutral
+P6,Desk Lamp,C72,"Terrible, broke after a week",2,2024-04-07,terrible broke week,-2,Negative
+P6,Desk Lamp,C70,"Very happy, fantastic and durable",5,2024-02-20,happy fantastic durable,3,Positive
+P1,Wireless Earbuds,C70,Package contains the item and a manual,3,2024-04-08,package contains item manual,0,Neutral
+P4,Laptop Stand,C7,Package contains the item and a manual,3,2024-07-14,package contains item manual,0,Neutral
+P4,Laptop Stand,C71,"Awful experience, very disappointed",2,2024-10-15,awful experience disappointed,-2,Negative
+P5,Water Bottle,C130,"Excellent quality, I love it",4,2024-06-18,excellent quality love,2,Positive
+P6,Desk Lamp,C179,"Awful experience, very disappointed",1,2024-12-15,awful experience disappointed,-2,Negative
+P2,Coffee Maker,C100,"Very happy, fantastic and durable",4,2024-12-18,happy fantastic durable,3,Positive
+P5,Water Bottle,C105,"Bad design, cheap and useless",2,2024-09-07,bad design cheap useless,-3,Negative
+P1,Wireless Earbuds,C143,Standard size as listed,3,2024-02-21,standard size listed,0,Neutral
+P4,Laptop Stand,C194,"Excellent quality, I love it",5,2024-08-16,excellent quality love,2,Positive
+P6,Desk Lamp,C58,It arrived on Tuesday,3,2024-10-04,arrived tuesday,0,Neutral
+P4,Laptop Stand,C61,It arrived on Tuesday,3,2024-07-26,arrived tuesday,0,Neutral
+P1,Wireless Earbuds,C94,"Bad design, cheap and useless",1,2024-07-18,bad design cheap useless,-3,Negative
+P4,Laptop Stand,C78,"Terrible, broke after a week",1,2024-01-11,terrible broke week,-2,Negative
+P2,Coffee Maker,C64,"Awful experience, very disappointed",1,2024-11-08,awful experience disappointed,-2,Negative
+P3,Yoga Mat,C96,It arrived on Tuesday,3,2024-07-17,arrived tuesday,0,Neutral
+P2,Coffee Maker,C164,Standard size as listed,3,2024-03-17,standard size listed,0,Neutral
+P4,Laptop Stand,C187,Great value and works perfectly,5,2024-01-16,great value works perfectly,3,Positive
+P4,Laptop Stand,C37,"Terrible, broke after a week",1,2024-01-24,terrible broke week,-2,Negative
+P2,Coffee Maker,C50,Great value and works perfectly,4,2024-02-26,great value works perfectly,3,Positive
+P1,Wireless Earbuds,C19,Great value and works perfectly,5,2024-12-27,great value works perfectly,3,Positive
+P1,Wireless Earbuds,C98,"Awful experience, very disappointed",2,2024-01-24,awful experience disappointed,-2,Negative
+P3,Yoga Mat,C117,Standard size as listed,3,2024-01-07,standard size listed,0,Neutral
+P4,Laptop Stand,C106,It arrived on Tuesday,3,2024-11-05,arrived tuesday,0,Neutral
+P1,Wireless Earbuds,C87,"Bad design, cheap and useless",1,2024-11-04,bad design cheap useless,-3,Negative
+P3,Yoga Mat,C90,Standard size as listed,3,2024-08-02,standard size listed,0,Neutral
+P5,Water Bottle,C77,It arrived on Tuesday,3,2024-04-17,arrived tuesday,0,Neutral
+P1,Wireless Earbuds,C79,Poor quality and a waste of money,1,2024-10-17,poor quality waste money,-2,Negative
+P6,Desk Lamp,C56,"Very happy, fantastic and durable",5,2024-01-03,happy fantastic durable,3,Positive
+P5,Water Bottle,C129,It arrived on Tuesday,3,2024-05-12,arrived tuesday,0,Neutral
+P2,Coffee Maker,C39,It arrived on Tuesday,3,2024-05-14,arrived tuesday,0,Neutral
+P3,Yoga Mat,C67,Poor quality and a waste of money,1,2024-12-14,poor quality waste money,-2,Negative
+P6,Desk Lamp,C56,It arrived on Tuesday,3,2024-08-10,arrived tuesday,0,Neutral
+P2,Coffee Maker,C97,"Awful experience, very disappointed",1,2024-08-13,awful experience disappointed,-2,Negative
+P1,Wireless Earbuds,C128,"Bad design, cheap and useless",1,2024-06-03,bad design cheap useless,-3,Negative
+P4,Laptop Stand,C116,"Awful experience, very disappointed",2,2024-02-16,awful experience disappointed,-2,Negative
+P1,Wireless Earbuds,C109,Standard size as listed,3,2024-10-02,standard size listed,0,Neutral
+P4,Laptop Stand,C166,"Awful experience, very disappointed",1,2024-05-01,awful experience disappointed,-2,Negative
+P3,Yoga Mat,C25,It arrived on Tuesday,3,2024-04-19,arrived tuesday,0,Neutral
+P6,Desk Lamp,C187,"Amazing product, highly recommended",4,2024-03-28,amazing product highly recommended,2,Positive
+P4,Laptop Stand,C88,"Very happy, fantastic and durable",5,2024-01-18,happy fantastic durable,3,Positive
+P6,Desk Lamp,C53,"Excellent quality, I love it",5,2024-09-17,excellent quality love,2,Positive
+P5,Water Bottle,C126,It arrived on Tuesday,3,2024-08-11,arrived tuesday,0,Neutral
+P1,Wireless Earbuds,C112,It arrived on Tuesday,3,2024-11-17,arrived tuesday,0,Neutral
+P2,Coffee Maker,C101,"Amazing product, highly recommended",4,2024-06-16,amazing product highly recommended,2,Positive
+P3,Yoga Mat,C105,It arrived on Tuesday,3,2024-02-05,arrived tuesday,0,Neutral
+P4,Laptop Stand,C111,Package contains the item and a manual,3,2024-01-21,package contains item manual,0,Neutral
+P5,Water Bottle,C56,It arrived on Tuesday,3,2024-08-16,arrived tuesday,0,Neutral
+P5,Water Bottle,C73,"Amazing product, highly recommended",5,2024-12-14,amazing product highly recommended,2,Positive
+P5,Water Bottle,C101,"Bad design, cheap and useless",1,2024-02-13,bad design cheap useless,-3,Negative
+P6,Desk Lamp,C191,Poor quality and a waste of money,1,2024-01-28,poor quality waste money,-2,Negative
+P3,Yoga Mat,C19,"Amazing product, highly recommended",4,2024-02-24,amazing product highly recommended,2,Positive
+P1,Wireless Earbuds,C42,It arrived on Tuesday,3,2024-03-09,arrived tuesday,0,Neutral
+P4,Laptop Stand,C37,Package contains the item and a manual,3,2024-03-09,package contains item manual,0,Neutral
+P3,Yoga Mat,C167,Package contains the item and a manual,3,2024-02-06,package contains item manual,0,Neutral
+P4,Laptop Stand,C172,Package contains the item and a manual,3,2024-06-18,package contains item manual,0,Neutral
+P3,Yoga Mat,C72,Package contains the item and a manual,3,2024-10-16,package contains item manual,0,Neutral
+P3,Yoga Mat,C104,"Very happy, fantastic and durable",5,2024-07-20,happy fantastic durable,3,Positive
+P3,Yoga Mat,C118,Poor quality and a waste of money,1,2024-09-19,poor quality waste money,-2,Negative
+P2,Coffee Maker,C154,"Awful experience, very disappointed",2,2024-12-16,awful experience disappointed,-2,Negative
+P5,Water Bottle,C181,Package contains the item and a manual,3,2024-06-25,package contains item manual,0,Neutral
+P3,Yoga Mat,C156,Package contains the item and a manual,3,2024-06-23,package contains item manual,0,Neutral
+P1,Wireless Earbuds,C129,Standard size as listed,3,2024-06-17,standard size listed,0,Neutral
+P1,Wireless Earbuds,C38,It arrived on Tuesday,3,2024-01-07,arrived tuesday,0,Neutral
+P4,Laptop Stand,C162,It arrived on Tuesday,3,2024-02-28,arrived tuesday,0,Neutral
+P2,Coffee Maker,C72,Great value and works perfectly,5,2024-03-18,great value works perfectly,3,Positive
+P4,Laptop Stand,C18,"Excellent quality, I love it",5,2024-07-28,excellent quality love,2,Positive
+P1,Wireless Earbuds,C98,It arrived on Tuesday,3,2024-05-15,arrived tuesday,0,Neutral
+P6,Desk Lamp,C174,"Awful experience, very disappointed",2,2024-10-16,awful experience disappointed,-2,Negative
+P2,Coffee Maker,C76,"Very happy, fantastic and durable",5,2024-12-05,happy fantastic durable,3,Positive
+P6,Desk Lamp,C143,"Excellent quality, I love it",4,2024-02-15,excellent quality love,2,Positive
+P3,Yoga Mat,C32,"Awful experience, very disappointed",2,2024-10-03,awful experience disappointed,-2,Negative
+P6,Desk Lamp,C131,Standard size as listed,3,2024-03-17,standard size listed,0,Neutral
+P5,Water Bottle,C132,Standard size as listed,3,2024-07-24,standard size listed,0,Neutral
+P4,Laptop Stand,C183,Poor quality and a waste of money,1,2024-04-04,poor quality waste money,-2,Negative
+P6,Desk Lamp,C40,Standard size as listed,3,2024-04-12,standard size listed,0,Neutral
+P4,Laptop Stand,C190,Poor quality and a waste of money,2,2024-09-10,poor quality waste money,-2,Negative
+P3,Yoga Mat,C191,It arrived on Tuesday,3,2024-01-01,arrived tuesday,0,Neutral
+P6,Desk Lamp,C118,"Amazing product, highly recommended",5,2024-12-16,amazing product highly recommended,2,Positive
+P2,Coffee Maker,C59,Standard size as listed,3,2024-02-19,standard size listed,0,Neutral
+P5,Water Bottle,C0,"Very happy, fantastic and durable",5,2024-05-21,happy fantastic durable,3,Positive
+P5,Water Bottle,C194,Poor quality and a waste of money,1,2024-03-24,poor quality waste money,-2,Negative
+P1,Wireless Earbuds,C160,Package contains the item and a manual,3,2024-02-05,package contains item manual,0,Neutral
+P5,Water Bottle,C171,Package contains the item and a manual,3,2024-09-07,package contains item manual,0,Neutral
+P6,Desk Lamp,C151,"Terrible, broke after a week",1,2024-07-03,terrible broke week,-2,Negative
+P6,Desk Lamp,C138,"Terrible, broke after a week",1,2024-01-13,terrible broke week,-2,Negative
+P1,Wireless Earbuds,C122,"Excellent quality, I love it",4,2024-06-13,excellent quality love,2,Positive
+P1,Wireless Earbuds,C172,Great value and works perfectly,4,2024-02-03,great value works perfectly,3,Positive
+P1,Wireless Earbuds,C17,Great value and works perfectly,4,2024-04-01,great value works perfectly,3,Positive
+P6,Desk Lamp,C149,"Terrible, broke after a week",2,2024-06-11,terrible broke week,-2,Negative
+P1,Wireless Earbuds,C71,Poor quality and a waste of money,2,2024-02-25,poor quality waste money,-2,Negative
+P5,Water Bottle,C103,"Amazing product, highly recommended",4,2024-06-14,amazing product highly recommended,2,Positive
+P3,Yoga Mat,C17,"Amazing product, highly recommended",4,2024-11-19,amazing product highly recommended,2,Positive
+P6,Desk Lamp,C49,"Very happy, fantastic and durable",4,2024-11-12,happy fantastic durable,3,Positive
+P4,Laptop Stand,C61,"Very happy, fantastic and durable",5,2024-02-23,happy fantastic durable,3,Positive
+P4,Laptop Stand,C165,Poor quality and a waste of money,1,2024-11-05,poor quality waste money,-2,Negative
+P6,Desk Lamp,C175,Great value and works perfectly,5,2024-11-20,great value works perfectly,3,Positive
+P2,Coffee Maker,C18,"Awful experience, very disappointed",1,2024-07-09,awful experience disappointed,-2,Negative
+P5,Water Bottle,C191,"Terrible, broke after a week",1,2024-01-18,terrible broke week,-2,Negative
+P2,Coffee Maker,C146,"Bad design, cheap and useless",1,2024-07-07,bad design cheap useless,-3,Negative
+P1,Wireless Earbuds,C78,Package contains the item and a manual,3,2024-02-28,package contains item manual,0,Neutral
+P5,Water Bottle,C78,"Terrible, broke after a week",1,2024-08-22,terrible broke week,-2,Negative
+P6,Desk Lamp,C80,Poor quality and a waste of money,1,2024-07-24,poor quality waste money,-2,Negative
+P5,Water Bottle,C165,"Bad design, cheap and useless",1,2024-05-26,bad design cheap useless,-3,Negative
+P6,Desk Lamp,C136,It arrived on Tuesday,3,2024-08-25,arrived tuesday,0,Neutral
+P3,Yoga Mat,C184,"Excellent quality, I love it",4,2024-11-23,excellent quality love,2,Positive
+P1,Wireless Earbuds,C2,Poor quality and a waste of money,2,2024-12-22,poor quality waste money,-2,Negative
+P5,Water Bottle,C79,Poor quality and a waste of money,2,2024-07-17,poor quality waste money,-2,Negative
+P6,Desk Lamp,C68,Standard size as listed,3,2024-12-20,standard size listed,0,Neutral
+P2,Coffee Maker,C199,"Excellent quality, I love it",4,2024-12-20,excellent quality love,2,Positive
+P2,Coffee Maker,C57,It arrived on Tuesday,3,2024-06-17,arrived tuesday,0,Neutral
+P3,Yoga Mat,C1,Standard size as listed,3,2024-01-27,standard size listed,0,Neutral
+P6,Desk Lamp,C134,"Very happy, fantastic and durable",5,2024-05-03,happy fantastic durable,3,Positive
+P1,Wireless Earbuds,C44,Poor quality and a waste of money,1,2024-05-12,poor quality waste money,-2,Negative
+P4,Laptop Stand,C157,Package contains the item and a manual,3,2024-09-26,package contains item manual,0,Neutral
+P3,Yoga Mat,C70,Poor quality and a waste of money,1,2024-07-19,poor quality waste money,-2,Negative
+P3,Yoga Mat,C25,"Amazing product, highly recommended",5,2024-09-20,amazing product highly recommended,2,Positive
+P4,Laptop Stand,C199,Great value and works perfectly,4,2024-08-04,great value works perfectly,3,Positive
+P5,Water Bottle,C100,Standard size as listed,3,2024-05-08,standard size listed,0,Neutral
+P3,Yoga Mat,C62,It arrived on Tuesday,3,2024-08-17,arrived tuesday,0,Neutral
+P6,Desk Lamp,C178,"Amazing product, highly recommended",4,2024-04-03,amazing product highly recommended,2,Positive
+P1,Wireless Earbuds,C113,Package contains the item and a manual,3,2024-12-15,package contains item manual,0,Neutral
